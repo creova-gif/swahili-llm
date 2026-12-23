@@ -1,3 +1,6 @@
+> **Field survey** — an exploration, not a shipping product.
+> The instruments that came out of this practice: [`keelway-verify`](https://github.com/creova-gif/keelway/tree/main/pkgs/keelway-evidence) · [`attestline`](https://github.com/creova-gif/attestline)
+
 # LughaLLM — Research Scaffold & Evaluation Harness (`swahili-llm`)
 
 **Open-source Swahili & Sheng evaluation dataset (`Swahili-Bench`), QLoRA fine-tuning scaffold, FastAPI dialect-routing gateway, SQLite token ledger, and offline channel simulation harness.**
